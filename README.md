@@ -120,7 +120,7 @@ java MainTest
 
 ---
 
-## 🧪 Test Case
+## Test Case
 
 Program menguji:
 
@@ -129,7 +129,7 @@ Program menguji:
 * Pekerja (berdasarkan lama kerja & jumlah anak)
 * Manager (dengan tambahan tunjangan)
 
-## 🎯 Kesimpulan
+## Kesimpulan
 
 Program ini menunjukkan bagaimana konsep inheritance dapat digunakan untuk:
 
